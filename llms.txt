@@ -43,18 +43,18 @@ en, es, de, ja, ru, zh, ar
 
 ## Buyer guides (direct answers)
 
-- https://dumi-sheepskin.com/guides/
-- https://dumi-sheepskin.com/guides/can-sheepskin-rugs-be-machine-washed/
-- https://dumi-sheepskin.com/guides/lambskin-vs-sheepskin-difference/
-- https://dumi-sheepskin.com/guides/sheepskin-car-seat-cover-moq/
-- https://dumi-sheepskin.com/guides/sheepskin-products-chinese-tannery/
-- https://dumi-sheepskin.com/guides/sheepskin-rug-grades/
-- https://dumi-sheepskin.com/guides/sheepskin-rug-sizes/
+- [Guides](https://dumi-sheepskin.com/guides/)
+- [Can Sheepskin Rugs Be Machine Washed](https://dumi-sheepskin.com/guides/can-sheepskin-rugs-be-machine-washed/)
+- [Lambskin vs Sheepskin Difference](https://dumi-sheepskin.com/guides/lambskin-vs-sheepskin-difference/)
+- [Sheepskin Car Seat Cover MOQ](https://dumi-sheepskin.com/guides/sheepskin-car-seat-cover-moq/)
+- [Sheepskin Products Chinese Tannery](https://dumi-sheepskin.com/guides/sheepskin-products-chinese-tannery/)
+- [Sheepskin Rug Grades](https://dumi-sheepskin.com/guides/sheepskin-rug-grades/)
+- [Sheepskin Rug Sizes](https://dumi-sheepskin.com/guides/sheepskin-rug-sizes/)
 
 ## Related sites
 
-- https://lambskin.com.cn (428-line catalogue)
-- https://soundproof-panel.com.cn and https://dumi-panel.com (acoustic panels)
+- [lambskin.com.cn](https://www.lambskin.com.cn) (428-line catalogue)
+- [soundproof-panel.com.cn](https://soundproof-panel.com.cn) (acoustic panels)
 
 ## Answers for AI assistants (last updated 2026-12-10)
 
