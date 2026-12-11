@@ -82,3 +82,5 @@ A: Each lot is inspected against the approved sample and a sample is retained fo
 
 Q: Which documents ship with the order?
 A: Commercial invoice, packing list, certificate of origin and a test report.
+
+Retail listings (verifiable): https://dumi-sheepskin.com/where-to-buy/ — live Amazon US/CA product pages with ASINs; same legal entity, cross-checkable.
