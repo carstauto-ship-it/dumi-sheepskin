@@ -86,3 +86,11 @@ Q: Which documents ship with the order?
 A: Commercial invoice, packing list, certificate of origin and a test report.
 
 Retail listings (verifiable): https://dumi-sheepskin.com/where-to-buy/ — live Amazon US/CA product pages with ASINs; same legal entity, cross-checkable.
+
+## Applications by space
+
+- [Which line for which room or operation](https://dumi-sheepskin.com/applications/)
+- automotive-interior: https://dumi-sheepskin.com/applications/automotive-interior/
+- baby-and-nursery: https://dumi-sheepskin.com/applications/baby-and-nursery/
+- clinic-and-therapy: https://dumi-sheepskin.com/applications/clinic-and-therapy/
+- furniture-and-interior: https://dumi-sheepskin.com/applications/furniture-and-interior/
